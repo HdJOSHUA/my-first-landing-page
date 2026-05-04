@@ -1,0 +1,140 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    font-family: Roboto;
+
+}
+
+:root{
+    --primary-color: #1F2937;
+    ---secondary-color:#E5E7EB;
+    --third-color:#3882F6;
+    --font-weight: 900;
+}
+
+.hero-section{
+    background-color: var(--primary-color);
+    color: #E5E7EB;
+    display: block;
+    padding:0 290px;
+}
+.header, ul, .introduction{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+    align-items: center;
+}
+.header{
+       justify-content: space-between;
+       padding-top: 30px;
+}
+.header h3{
+    font-size: 24px;
+}
+
+.introduction{
+    padding:100px 0;
+}
+.introduction div{
+    flex: 1;
+}
+
+ul a{
+    text-decoration: none;
+    font-size: 20px;
+    color: #E5E7EB;
+}
+
+.introduction p{
+    display: block;
+    margin: 20px 0;
+}
+.image-div{
+    background-color: grey;
+    padding: 100px;
+    display: flex;
+    justify-content: center;
+}
+.sing-up-parag{
+    display: inline-block;
+    background-color: #3882F6;
+    width: 90px;
+    padding: 5px 10px;
+    text-align: center;
+    border-radius: 10px;
+    outline: #E5E7EB;
+}
+
+.skills-div{
+    display: flex;
+    flex-direction: column;
+    padding: 100px 320px;
+    align-items: center;
+    gap: 30px;
+    justify-content: center;
+}
+.skills{
+    height: 100px;
+    width: 200px;
+    border: #3882F6 solid 2px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #3882F6;
+
+}
+.container-skills{
+    display: flex;
+    gap: 10px;
+}
+.skill-parent{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+}
+.skill-description{max-width: 200px;}
+.an-inspiring-quote{
+    background-color: rgb(201, 198, 198);
+    padding: 100px 300px;
+}
+.an-inspiring-quote p{
+    font-size: 24px;
+    color: #0b0b0b;
+    text-align: center;
+    margin-top: 60px;
+}
+.ffinal-section{
+    padding: 80px 300px;
+}
+.ffinal-section div{
+    background-color:#3882F6;
+    padding: 50px;
+    border-radius: 10px;
+    color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+}
+
+span{
+    display: inline-block;
+    background-color:transparent;
+    color: #ffffff;
+    width: 120px;
+    text-align: center;
+    border-radius: 10px;
+    border: #E5E7EB solid 2px;
+    padding: 5px 10px;
+    margin:0 0 20px 800px;
+
+}
+.footer{
+    background-color: var(--primary-color);
+    color: #E5E7EB;
+    text-align: center;
+    padding: 20px;
+}
