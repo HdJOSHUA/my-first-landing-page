@@ -108,6 +108,14 @@ ul a{
     text-align: center;
     margin-top: 60px;
 }
+
+.strond-in-quotes{
+    display: block;
+    text-align: right;
+    font-size: 18px;
+    color: #0b0b0b;
+    margin-top: 20px;
+}
 .ffinal-section{
     padding: 80px 300px;
 }
